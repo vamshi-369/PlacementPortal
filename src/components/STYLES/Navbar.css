@@ -1,0 +1,36 @@
+.stu-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #004080;
+  padding: 20px 20px;
+  color: white;
+}
+
+.logo {
+  font-size: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-links li:hover {
+  text-decoration: underline;
+}
+
+.profile{
+    height: 40px;
+    width: 40px;
+    background-color: white;
+    border-radius: 50%;
+    text-align: center;
+}
